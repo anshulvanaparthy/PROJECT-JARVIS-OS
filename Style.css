@@ -1,0 +1,363 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #03070d;
+    color: #d9f3ff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 1px solid #0879a5;
+    padding: 15px 5px;
+}
+
+.logo {
+    color: #42d9ff;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.status {
+    color: #42ffb0;
+    font-size: 11px;
+}
+
+#clock {
+    color: #42d9ff;
+    font-size: 14px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.panel {
+    background: #071522;
+    border: 1px solid #0879a5;
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px #00608022;
+}
+
+.panel h2 {
+    color: #42d9ff;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.panel p {
+    font-size: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #17364a;
+    color: #9dbdcc;
+}
+
+.panel p span {
+    float: right;
+    color: #42ffb0;
+}
+
+.core {
+    text-align: center;
+    padding: 25px 5px;
+}
+
+.orb {
+    width: 210px;
+    height: 210px;
+    border: 2px solid #24cfff;
+    border-radius: 50%;
+    margin: 15px auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 15px #00cfff,
+                inset 0 0 25px #007fa8;
+    animation: pulse 3s infinite ease-in-out;
+}
+
+.orb-inner {
+    width: 155px;
+    height: 155px;
+    border: 1px solid #42d9ff;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, #103b58, #03070d);
+}
+
+.core-text {
+    color: #42d9ff;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.core-status {
+    color: #42ffb0;
+    font-size: 9px;
+    margin-top: 8px;
+}
+
+.core h2 {
+    color: #42d9ff;
+    font-size: 14px;
+}
+
+.core p {
+    color: #7898a9;
+    font-size: 10px;
+    margin-top: 10px;
+}
+
+.commands button {
+    width: 100%;
+    background: #092338;
+    color: #42d9ff;
+    border: 1px solid #0879a5;
+    padding: 12px 5px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.commands button:active {
+    background: #0879a5;
+    color: white;
+}
+
+.schedule {
+    grid-column: 1 / -1;
+}
+
+footer {
+    text-align: center;
+    color: #54798a;
+    font-size: 10px;
+    padding: 25px 5px;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 15px #00cfff;
+    }
+    50% {
+        transform: scale(1.04);
+        box-shadow: 0 0 35px #00cfff;
+    }
+}
+
+@media (max-width: 700px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule {
+        grid-column: auto;
+    }
+
+    .orb {
+        width: 190px;
+        height: 190px;
+    }
+}* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #03070d;
+    color: #d9f3ff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 1px solid #0879a5;
+    padding: 15px 5px;
+}
+
+.logo {
+    color: #42d9ff;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.status {
+    color: #42ffb0;
+    font-size: 11px;
+}
+
+#clock {
+    color: #42d9ff;
+    font-size: 14px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.panel {
+    background: #071522;
+    border: 1px solid #0879a5;
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px #00608022;
+}
+
+.panel h2 {
+    color: #42d9ff;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.panel p {
+    font-size: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #17364a;
+    color: #9dbdcc;
+}
+
+.panel p span {
+    float: right;
+    color: #42ffb0;
+}
+
+.core {
+    text-align: center;
+    padding: 25px 5px;
+}
+
+.orb {
+    width: 210px;
+    height: 210px;
+    border: 2px solid #24cfff;
+    border-radius: 50%;
+    margin: 15px auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 15px #00cfff,
+                inset 0 0 25px #007fa8;
+    animation: pulse 3s infinite ease-in-out;
+}
+
+.orb-inner {
+    width: 155px;
+    height: 155px;
+    border: 1px solid #42d9ff;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, #103b58, #03070d);
+}
+
+.core-text {
+    color: #42d9ff;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.core-status {
+    color: #42ffb0;
+    font-size: 9px;
+    margin-top: 8px;
+}
+
+.core h2 {
+    color: #42d9ff;
+    font-size: 14px;
+}
+
+.core p {
+    color: #7898a9;
+    font-size: 10px;
+    margin-top: 10px;
+}
+
+.commands button {
+    width: 100%;
+    background: #092338;
+    color: #42d9ff;
+    border: 1px solid #0879a5;
+    padding: 12px 5px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.commands button:active {
+    background: #0879a5;
+    color: white;
+}
+
+.schedule {
+    grid-column: 1 / -1;
+}
+
+footer {
+    text-align: center;
+    color: #54798a;
+    font-size: 10px;
+    padding: 25px 5px;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 15px #00cfff;
+    }
+    50% {
+        transform: scale(1.04);
+        box-shadow: 0 0 35px #00cfff;
+    }
+}
+
+@media (max-width: 700px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule {
+        grid-column: auto;
+    }
+
+    .orb {
+        width: 190px;
+        height: 190px;
+    }
+}
